@@ -1,0 +1,31 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.clock{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+    background-color: rgb(180, 133, 224);
+    width: 100%;
+    height: 100vh;
+}
+.time{
+    background-color: purple;
+    height: 60px;
+    width: 85px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 5px;
+    flex-wrap: wrap;
+
+}
+.clock,.time{
+    gap: 10px;
+}
+p{
+        font-weight: bold;
+}
